@@ -1,0 +1,21 @@
+{
+  "name": "claude-playwright",
+  "version": "1.0.0",
+  "description": "Cookie-backed headless browser automation for Claude Code",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-authenticated.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "dump-cookies": "node scripts/dump-cookies.mjs",
+    "session": "node scripts/playwright-session.mjs",
+    "test": "node tests/smoke.mjs",
+    "setup": "npm install && npx playwright install chromium"
+  },
+  "keywords": ["playwright", "browser", "automation", "cookies", "claude"],
+  "author": "Shinobister",
+  "license": "MIT",
+  "dependencies": {
+    "chrome-cookies-secure": "^3.0.2",
+    "playwright": "^1.59.1"
+  }
+}
